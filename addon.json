@@ -1,0 +1,6 @@
+{
+	"title": "GHair",
+	"type": "model",
+	"tags": [ "fun", "realism" ],
+	"ignore": [ "src/*", "*.md", "*.gif" ]
+}
